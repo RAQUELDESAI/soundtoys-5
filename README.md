@@ -62,3 +62,4 @@ Learn the mix knob before anything else. Set every effect to 50 percent wet, the
 Soundtoys and the individual plugin names are trademarks of Soundtoys, Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:6c50ee95ec -->
+
